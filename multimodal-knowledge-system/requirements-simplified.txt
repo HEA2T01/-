@@ -1,0 +1,8 @@
+# 简化模式依赖（不包含重型 AI 模型）
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+streamlit>=1.40.0
+pydantic>=2.9.2
+numpy>=1.26.0
+python-multipart>=0.0.10
+requests>=2.31.0
